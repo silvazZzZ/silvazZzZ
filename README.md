@@ -5,7 +5,7 @@ Estudante de Ciência da Computação na UNIVALI, com experiência em UI/UX Desi
 
 Tenho interesse em criar aplicações que unam boas experiências visuais, usabilidade e código bem estruturado, conectando design e desenvolvimento para construir soluções intuitivas e funcionais.
 
-<h2>Contato</h2>
+<h3>Contato</h3>
 
 <a href="https://www.linkedin.com/in/irivam-junior/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:irivamjunior717@gmail.com">Email</a>
 
