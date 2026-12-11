@@ -1,9 +1,9 @@
 
 <h2>Irivam Junior</h2>
 
-Estudante de Ciência da Computação na UNIVALI, interessado em desenvolver aplicações web com interfaces bem construídas e código organizado.
+Estudante de Ciência da Computação na UNIVALI, com experiência em UI/UX Design e desenvolvimento web. Trabalho com tecnologias como JavaScript, React, PHP, Laravel e Tailwind CSS.
 
-Meu foco está no desenvolvimento front-end com JavaScript e React, enquanto amplio meus conhecimentos em back-end com PHP, Laravel e Java.
+Tenho interesse em criar aplicações que unam boas experiências visuais, usabilidade e código bem estruturado, conectando design e desenvolvimento para construir soluções intuitivas e funcionais.
 
 <a href="https://www.linkedin.com/in/irivam-junior/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:irivamjunior717@gmail.com">Email</a>
 
