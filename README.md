@@ -1,4 +1,5 @@
-## 💻 Olá, meu nome é {Irivam Junior}. Bem-Vindo ao meu GitHub!
+## Irivam Junior
+---
 
 Sou um desenvolvedor em formação com foco em criar soluções funcionais e visualmente bem construídas. Tenho experiência com Java e JavaScript, além de conhecimentos em UI/UX, buscando sempre unir lógica e design para criar aplicações mais intuitivas.
 
