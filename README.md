@@ -5,7 +5,7 @@ Estudante de Ciência da Computação na UNIVALI, interessado em desenvolver apl
 
 Meu foco está no desenvolvimento front-end com JavaScript e React, enquanto amplio meus conhecimentos em back-end com PHP, Laravel e Java.
 
-<a href="SEU-LINK-LINKEDIN">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:SEU-EMAIL">Email</a>
+<a href="(https://www.linkedin.com/in/irivam-junior/)">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:irivamjunior717@gmail.com">Email</a>
 
 <hr/>
 
