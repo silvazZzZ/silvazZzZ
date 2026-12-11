@@ -17,10 +17,10 @@ Meu foco está no desenvolvimento front-end com JavaScript e React, enquanto amp
 
 <h3>Tech stack</h3>
 
-<b>Front end:</b> JavaScript, React, HTML, CSS, Sass, Tailwind CSS<br/>
+<b>Front end:</b> JavaScript, TypeScript, React, Tailwind CSS, Sass<br/>
 <b>Back end:</b> PHP, Laravel, Java<br/>
 <b>Database:</b> PostgreSQL, MySQL, SQLite<br/>
-<b>Tools:</b> Git, GitHub, Linux, Figma, Docker
+<b>Tools:</b> Git, GitHub, GitLab, Linux, Figma, Docker
 
 <hr/>
 
