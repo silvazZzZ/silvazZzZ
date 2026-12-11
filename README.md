@@ -9,8 +9,6 @@ Tenho interesse em criar aplicações que unam boas experiências visuais, usabi
 
 <a href="https://www.linkedin.com/in/irivam-junior/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:irivamjunior717@gmail.com">Email</a>
 
-<hr/>
-
 <h3>Projetos em destaque</h3>
 
 <p><i>Em breve...</i></p>
