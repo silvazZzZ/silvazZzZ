@@ -26,4 +26,4 @@ Meu foco está no desenvolvimento front-end com JavaScript e React, enquanto amp
 
 <h3>Atualmente estudando</h3>
 
-React · TypeScript · Java · Spring Boot · APIs REST
+Arquitetura MVC · React · PHP · SQL · APIs REST
