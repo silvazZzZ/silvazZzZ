@@ -1,5 +1,5 @@
 
-<h2>Irivam Junior</h2>
+<h2>Olá, Eu sou o Irivam 👋</h2>
 
 Estudante de Ciência da Computação na UNIVALI, com experiência em UI/UX Design e desenvolvimento web. Trabalho com tecnologias como JavaScript, React, PHP, Laravel e Tailwind CSS.
 
