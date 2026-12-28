@@ -13,6 +13,8 @@ Tenho interesse em criar aplicações que unam boas experiências visuais, usabi
 
 **Vanilla Theme** — Tema dark minimalista para Visual Studio Code, desenvolvido com foco em clareza, equilíbrio visual e conforto durante a programação.
 
+<img src=assets/vanilla-profile.webp>
+
 <a href="https://github.com/silvazZzZ/vanilla-theme">GitHub Repository</a> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=silvazZzZ.vanilla">Visual Studio Marketplace</a>
 <hr/>
 
