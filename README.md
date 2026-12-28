@@ -11,11 +11,11 @@ Tenho interesse em criar aplicações que unam boas experiências visuais, usabi
 
 <h3>Projetos em destaque</h3>
 
+**Vanilla Theme:** Tema dark minimalista para VS Code, com foco em clareza e conforto visual.
+
 <a href="https://marketplace.visualstudio.com/items?itemName=silvazZzZ.vanilla">
   <img src="./assets/vanilla-profile.webp" alt="Vanilla Theme Preview" width="800">
 </a>
-
-**Tema dark minimalista para VS Code, com foco em clareza e conforto visual.**
 
 <sub>Figma · VS Code · JSON · TypeScript · npm · VSCE · GitHub</sub>
 
