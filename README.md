@@ -5,17 +5,19 @@ Estudante de Ciência da Computação na UNIVALI, com experiência em UI/UX Desi
 
 Tenho interesse em criar aplicações que unam boas experiências visuais, usabilidade e código bem estruturado, conectando design e desenvolvimento para construir soluções intuitivas e funcionais.
 
-<h3>Contato</h3>
-
 <a href="https://www.linkedin.com/in/irivam-junior/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:irivamjunior717@gmail.com">Email</a>
 
-<h3>Projetos em destaque</h3>
+---
 
-**Vanilla Theme** — Tema dark minimalista para Visual Studio Code, desenvolvido com foco em clareza, equilíbrio visual e conforto durante a programação.
+<h3>Projetos em destaque</h3>
 
 <a href="https://marketplace.visualstudio.com/items?itemName=silvazZzZ.vanilla">
   <img src="./assets/vanilla-profile.webp" alt="Vanilla Theme Preview" width="800">
 </a>
+
+**Tema dark minimalista para VS Code, com foco em clareza e conforto visual.**
+
+<sub>Figma · VS Code · JSON · TypeScript · npm · VSCE · GitHub</sub>
 
 <a href="https://github.com/silvazZzZ/vanilla-theme">GitHub Repository</a> &nbsp;·&nbsp; <a href="https://marketplace.visualstudio.com/items?itemName=silvazZzZ.vanilla">Visual Studio Marketplace</a>
 <hr/>
